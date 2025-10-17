@@ -1,0 +1,2 @@
+# SamsungPadang
+semua  kegiatan samsung
